@@ -26,6 +26,8 @@ RECIPE_OUTPUT_FORMAT.md – Standardized recipe presentation.
 EXAMPLES.md – Example search scenarios.
 Intended Use
 
+https://github.com/yaelben-ops/PI/blob/main/test_s
+
 AI assistants, autonomous agents, recipe discovery applications, and AI-powered cooking tools can use these guidelines as a reference when searching for recipes.
 
 License
